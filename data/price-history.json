@@ -1734,9 +1734,26 @@
       "price_loss_amount": 3093480.0,
       "price_loss_pct": 63.8,
       "price_remaining_pct": 36.2
+    },
+    {
+      "date": "2026-12-11",
+      "close_price": 123.0,
+      "market_value": 1660500.0,
+      "total_value": 1674000.0,
+      "cash_received": 13500.0,
+      "shares": 13500,
+      "adj_close": 123.0,
+      "restored_buy_price": 359.15,
+      "restored_cost_basis": 4848480.0,
+      "loss_amount": 3187980.0,
+      "loss_pct": 65.57,
+      "remaining_pct": 34.43,
+      "price_loss_amount": 3187980.0,
+      "price_loss_pct": 65.75,
+      "price_remaining_pct": 34.25
     }
   ],
-  "last_updated": "2026-12-11T08:30:45.246199+08:00",
+  "last_updated": "2026-12-11T09:48:10.583640+08:00",
   "config_snapshot": {
     "ticker": "5386.TWO",
     "stock_name": "青雲",
